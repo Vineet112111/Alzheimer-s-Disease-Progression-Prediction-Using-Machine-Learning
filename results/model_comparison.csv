@@ -1,0 +1,6 @@
+Experiment,Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,CV_Accuracy_Mean,CV_Accuracy_Std,CV_F1_Mean,CV_ROC_AUC_Mean
+Clinical + MRI (No CDR),Logistic Regression,0.8133,0.8571,0.7059,0.7742,0.868,0.8073,0.0556,0.7726,0.8931
+Clinical + MRI (No CDR),Random Forest,0.7733,0.84,0.6176,0.7119,0.8085,0.7858,0.046,0.7467,0.8557
+Clinical + MRI (No CDR),XGBoost,0.76,0.7857,0.6471,0.7097,0.8063,0.7645,0.0524,0.722,0.8594
+Clinical + MRI (No CDR),Decision Tree,0.72,0.697,0.6765,0.6866,0.7382,0.719,0.0862,0.6976,0.7744
+Clinical + MRI (No CDR),Support Vector Machine,0.7067,0.7727,0.5,0.6071,0.7604,0.7673,0.0667,0.7183,0.8439
